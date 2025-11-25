@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://aussiesky.github.io/aussiesky_hd//sitemap.xml
+
